@@ -63,10 +63,10 @@
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
         <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
         <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
-        <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
-        <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
+        <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
         <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
-        <git-commit-id-maven-plugin.version>10.0.2</git-commit-id-maven-plugin.version>
+        <git-commit-id-maven-plugin.version>10.1.0</git-commit-id-maven-plugin.version>
         <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
         <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <cyclonedx-maven-plugin.version>2.9.3</cyclonedx-maven-plugin.version>
